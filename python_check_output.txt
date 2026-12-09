@@ -1,0 +1,28 @@
+Total sales records loaded: 1760
+SKU 1: n=12, Python=1005.58, SQL=1005.58 - OK
+SKU 2: n=12, Python=813.58, SQL=813.58 - OK
+SKU 3: n=12, Python=605.42, SQL=605.42 - OK
+SKU 4: n=12, Python=488.83, SQL=488.83 - OK
+SKU 5: n=10, Python=719.1, SQL=719.1 - OK
+SKU 6: n=12, Python=667.75, SQL=667.75 - OK
+SKU 7: n=10, Python=357.8, SQL=357.8 - OK
+SKU 8: n=12, Python=273.0, SQL=273.0 - OK
+SKU 9: n=11, Python=1812.18, SQL=1812.18 - OK
+SKU 10: n=12, Python=2385.42, SQL=2385.42 - OK
+SKU 11: n=11, Python=1986.18, SQL=1986.18 - OK
+SKU 12: n=12, Python=905.58, SQL=905.58 - OK
+SKU 13: n=10, Python=414.2, SQL=414.2 - OK
+SKU 14: n=12, Python=254.25, SQL=254.25 - OK
+SKU 15: n=11, Python=191.55, SQL=191.55 - OK
+SKU 16: n=11, Python=333.18, SQL=333.18 - OK
+SKU 17: n=11, Python=1048.82, SQL=1048.82 - OK
+SKU 18: n=9, Python=157.78, SQL=157.78 - OK
+SKU 19: n=12, Python=1368.67, SQL=1368.67 - OK
+SKU 20: n=12, Python=819.92, SQL=819.92 - OK
+Festive: Python=22.5%, SQL=22.5% - OK
+Regular: Python=6.01%, SQL=6.01% - OK
+Dry Fruits & Gifting: Python=2.0771, SQL=2.0771 - OK
+Pooja & Decor: Python=3.0651, SQL=3.0651 - OK
+Snacks & Beverages: Python=1.4270, SQL=1.4270 - OK
+Sweets & Mithai: Python=2.4028, SQL=2.4028 - OK
+ALL CHECKS PASSED
